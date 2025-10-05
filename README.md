@@ -1,4 +1,4 @@
-# Leonardus Guntur — Portfolio
+# Leo Gunawan — Portfolio
 
 > Data-driven B2B professional pivoting to **Data Analytics** with 3+ years of experience in automotive & building materials.  
 > Focus: turning sales & operations data into **clear, actionable insights**.
